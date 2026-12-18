@@ -1,0 +1,95 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:oxeye_daisy": 1,
+      "minecraft:cobblestone_wall": 35,
+      "minecraft:spruce_stairs": 20,
+      "minecraft:iron_pickaxe": 26,
+      "minecraft:stone_stairs": 1,
+      "minecraft:spruce_slab": 5,
+      "minecraft:cooked_beef": 3,
+      "minecraft:stone_brick_stairs": 23,
+      "minecraft:stone_bricks": 204,
+      "minecraft:white_stained_glass_pane": 21,
+      "minecraft:torch": 1,
+      "minecraft:bread": 3,
+      "minecraft:dirt": 47,
+      "minecraft:brown_shulker_box": 1,
+      "minecraft:iron_shovel": 116
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 21492,
+      "minecraft:walk_one_cm": 232776,
+      "minecraft:leave_game": 4,
+      "minecraft:mob_kills": 1,
+      "minecraft:damage_taken": 680,
+      "minecraft:play_time": 63391,
+      "minecraft:damage_dealt": 239,
+      "minecraft:open_shulker_box": 4,
+      "minecraft:jump": 832,
+      "minecraft:time_since_death": 21472,
+      "minecraft:drop": 6,
+      "minecraft:sprint_one_cm": 82897,
+      "minecraft:open_chest": 1,
+      "minecraft:fall_one_cm": 21611,
+      "minecraft:total_world_time": 63391,
+      "minecraft:fly_one_cm": 125377,
+      "minecraft:crouch_one_cm": 4060,
+      "minecraft:sneak_time": 1676,
+      "minecraft:deaths": 1
+    },
+    "minecraft:killed": {
+      "minecraft:spider": 1
+    },
+    "minecraft:killed_by": {
+      "minecraft:creeper": 1
+    },
+    "minecraft:dropped": {
+      "minecraft:stone_bricks": 1,
+      "minecraft:stone_brick_wall": 64,
+      "minecraft:dirt": 4
+    },
+    "minecraft:mined": {
+      "minecraft:stone_bricks": 6,
+      "minecraft:brown_shulker_box": 1,
+      "minecraft:white_stained_glass_pane": 1,
+      "minecraft:dirt": 10,
+      "minecraft:cobblestone_wall": 5,
+      "minecraft:dandelion": 2,
+      "minecraft:grass_block": 1,
+      "minecraft:short_grass": 9,
+      "minecraft:dirt_path": 20,
+      "minecraft:stone_brick_stairs": 4,
+      "minecraft:cornflower": 1,
+      "minecraft:oxeye_daisy": 1,
+      "minecraft:spruce_stairs": 1,
+      "minecraft:azure_bluet": 1,
+      "minecraft:stone_stairs": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:cobblestone_wall": 113,
+      "minecraft:dirt": 51,
+      "minecraft:white_stained_glass_pane": 111,
+      "minecraft:cooked_beef": 3,
+      "minecraft:white_stained_glass": 128,
+      "minecraft:iron_shovel": 2,
+      "minecraft:torch": 1,
+      "minecraft:azure_bluet": 2,
+      "minecraft:stone_brick_stairs": 52,
+      "minecraft:stone_brick_wall": 64,
+      "minecraft:bread": 4,
+      "minecraft:brown_shulker_box": 2,
+      "minecraft:oxeye_daisy": 2,
+      "minecraft:stone_stairs": 65,
+      "minecraft:string": 2,
+      "minecraft:stone_bricks": 33,
+      "minecraft:dandelion": 6,
+      "minecraft:wheat_seeds": 3,
+      "minecraft:iron_pickaxe": 2,
+      "minecraft:cornflower": 2,
+      "minecraft:spider_eye": 1,
+      "minecraft:spruce_stairs": 1
+    }
+  },
+  "DataVersion": 5023
+}

@@ -1,0 +1,39 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:birch_planks": 2,
+      "minecraft:bread": 3
+    },
+    "minecraft:crafted": {
+      "minecraft:birch_planks": 24,
+      "minecraft:crafting_table": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 31804,
+      "minecraft:walk_one_cm": 4958,
+      "minecraft:leave_game": 3,
+      "minecraft:walk_under_water_one_cm": 730,
+      "minecraft:play_time": 31804,
+      "minecraft:jump": 139,
+      "minecraft:time_since_death": 31804,
+      "minecraft:sprint_one_cm": 83511,
+      "minecraft:fall_one_cm": 2385,
+      "minecraft:swim_one_cm": 958,
+      "minecraft:total_world_time": 31804,
+      "minecraft:fly_one_cm": 27709,
+      "minecraft:crouch_one_cm": 293,
+      "minecraft:walk_on_water_one_cm": 61,
+      "minecraft:sneak_time": 333
+    },
+    "minecraft:picked_up": {
+      "minecraft:birch_log": 6,
+      "minecraft:birch_planks": 1
+    },
+    "minecraft:mined": {
+      "minecraft:birch_log": 6,
+      "minecraft:birch_leaves": 1,
+      "minecraft:birch_planks": 2
+    }
+  },
+  "DataVersion": 5023
+}

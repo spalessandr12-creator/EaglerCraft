@@ -1,0 +1,14 @@
+name: EagleSigns
+version: 1.0
+main: it.eaglesigns.EagleSigns
+api-version: '1.21'
+
+commands:
+  insegna:
+    description: Gestione delle insegne pubblicitarie
+    usage: /insegna give <giocatore> [quantita]
+
+permissions:
+  eaglesigns.admin:
+    description: Permette di distribuire insegne
+    default: op

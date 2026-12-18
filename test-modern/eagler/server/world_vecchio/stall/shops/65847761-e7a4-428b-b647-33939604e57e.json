@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "65847761-e7a4-428b-b647-33939604e57e",
+  "owner": "46774685-ef54-3f5b-aa9c-c61ae3efe744",
+  "ownerName": "Sori",
+  "location": {
+    "world": "minecraft:overworld",
+    "x": 112,
+    "y": 71,
+    "z": 36
+  },
+  "container": "minecraft:barrel",
+  "tokenConsumed": false,
+  "created": "2026-12-16T16:34:36.336598922Z",
+  "offers": [
+    {
+      "id": "9bdace23-ec84-4a06-a08c-109ce5e73faa",
+      "cost": [
+        null,
+        {
+          "amount": 1,
+          "item": {
+            "id": "minecraft:paper",
+            "nbt": "H4sIAAAAAAAA/52QsU4DMQyG/+PuUBsEVEXsfYSydqxgRGLqitzEvUaXS06Jg+jT8KrkOtARxODB1udfn62AGjfPJLTjmGzwwMPXDFfW4H6wnnWkg2xGGjnWaHXIXgBUCkqHYQyevaQ57i6oC5HVhMzR8qdEOjcVrq2QsxoVVPaGoysbpnTNPjiD2ZRdVtF0kU6FCftDTprkzNwmibZnOcaQu2OBGynRUC/UOX4tEqefGaDweLHROUkY3j0N/D+ftovM/o9Ciy15HXwQWhlaPa3Xv2iZ8naF5VveF5Nt7nsrO3KZU40FT7cN022bj2lWIkwpfAP80PsFsQEAAA=="
+          }
+        }
+      ],
+      "reward": [
+        {
+          "amount": 1,
+          "item": {
+            "id": "minecraft:jungle_log",
+            "nbt": "H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCSm5mXmlyUmFZilVWal56TGp+Tn87MwJqcX5pXwsDAwMgAAAa6pN89AAAA"
+          }
+        },
+        null
+      ]
+    }
+  ],
+  "preservedOffers": []
+}

@@ -1,0 +1,65 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:hay_block": 1,
+      "minecraft:grass_block": 5,
+      "minecraft:yellow_bed": 2,
+      "minecraft:jungle_log": 1,
+      "minecraft:paper": 3,
+      "minecraft:blue_shulker_box": 1,
+      "minecraft:white_wool": 30,
+      "minecraft:waxed_copper_chest": 1,
+      "minecraft:chest": 1,
+      "minecraft:anvil": 1,
+      "minecraft:dandelion": 1,
+      "minecraft:barrel": 12,
+      "minecraft:decorated_pot": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 111765,
+      "minecraft:walk_one_cm": 51351,
+      "minecraft:leave_game": 24,
+      "minecraft:walk_under_water_one_cm": 844,
+      "minecraft:play_time": 122398,
+      "minecraft:damage_dealt": 90,
+      "minecraft:open_shulker_box": 2,
+      "minecraft:jump": 114,
+      "minecraft:time_since_death": 122398,
+      "minecraft:drop": 12,
+      "minecraft:open_barrel": 24,
+      "minecraft:sprint_one_cm": 14902,
+      "minecraft:open_chest": 8,
+      "minecraft:sleep_in_bed": 1,
+      "minecraft:interact_with_smithing_table": 1,
+      "minecraft:fall_one_cm": 1998,
+      "minecraft:total_world_time": 122398,
+      "minecraft:fly_one_cm": 42972,
+      "minecraft:interact_with_anvil": 1,
+      "minecraft:walk_on_water_one_cm": 253,
+      "minecraft:crouch_one_cm": 33,
+      "minecraft:sneak_time": 137
+    },
+    "minecraft:mined": {
+      "minecraft:short_grass": 1,
+      "minecraft:yellow_bed": 3,
+      "minecraft:smithing_table": 1,
+      "minecraft:hay_block": 8
+    },
+    "minecraft:picked_up": {
+      "minecraft:yellow_bed": 3,
+      "minecraft:hay_block": 15,
+      "minecraft:smithing_table": 1,
+      "minecraft:grass_block": 1,
+      "minecraft:dandelion": 1,
+      "minecraft:paper": 5,
+      "minecraft:gold_nugget": 3,
+      "minecraft:bread": 4
+    },
+    "minecraft:dropped": {
+      "minecraft:gold_nugget": 3,
+      "minecraft:grass_block": 1,
+      "minecraft:paper": 12
+    }
+  },
+  "DataVersion": 5023
+}

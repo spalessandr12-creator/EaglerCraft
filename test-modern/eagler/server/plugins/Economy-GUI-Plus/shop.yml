@@ -1,0 +1,642 @@
+# Economy GUI+ shop. Prices are PER BUNDLE; amount sets bundle size.
+# -1 disables buying/selling. All enabled prices must be positive.
+# Categories/products can have permission: eco.shop.vip (or another permission).
+# Enchantment products give enchanted books, not direct tool upgrades.
+# Set to off to hide the starter catalog and use your entries under custom-categories.
+pre-installed-prices: on
+categories:
+  blocks:
+    display-name: '&7Blocks'
+    permission: ''
+    icon: STONE
+    items:
+      stone:
+        type: item
+        material: STONE
+        amount: 1
+        display-name: '&fStone'
+        buy-price: '8'
+        sell-price: '2'
+      cobblestone:
+        type: item
+        material: COBBLESTONE
+        amount: 1
+        display-name: '&fCobblestone'
+        buy-price: '4'
+        sell-price: '1'
+      dirt:
+        type: item
+        material: DIRT
+        amount: 1
+        display-name: '&fDirt'
+        buy-price: '4'
+        sell-price: '1'
+      sand:
+        type: item
+        material: SAND
+        amount: 1
+        display-name: '&fSand'
+        buy-price: '8'
+        sell-price: '2'
+      glass:
+        type: item
+        material: GLASS
+        amount: 1
+        display-name: '&fGlass'
+        buy-price: '12'
+        sell-price: '3'
+      oak_planks:
+        type: item
+        material: OAK_PLANKS
+        amount: 1
+        display-name: '&fOak Planks'
+        buy-price: '8'
+        sell-price: '2'
+      stone_bricks:
+        type: item
+        material: STONE_BRICKS
+        amount: 1
+        display-name: '&fStone Bricks'
+        buy-price: '12'
+        sell-price: '3'
+      bricks:
+        type: item
+        material: BRICKS
+        amount: 1
+        display-name: '&fBricks'
+        buy-price: '30'
+        sell-price: '8'
+      quartz_block:
+        type: item
+        material: QUARTZ_BLOCK
+        amount: 1
+        display-name: '&fQuartz Block'
+        buy-price: '48'
+        sell-price: '12'
+      obsidian:
+        type: item
+        material: OBSIDIAN
+        amount: 1
+        display-name: '&fObsidian'
+        buy-price: '120'
+        sell-price: '30'
+      glowstone:
+        type: item
+        material: GLOWSTONE
+        amount: 1
+        display-name: '&fGlowstone'
+        buy-price: '60'
+        sell-price: '15'
+      white_concrete:
+        type: item
+        material: WHITE_CONCRETE
+        amount: 1
+        display-name: '&fWhite Concrete'
+        buy-price: '16'
+        sell-price: '4'
+  ores:
+    display-name: '&bOres & Minerals'
+    permission: ''
+    icon: DIAMOND
+    items:
+      coal:
+        type: item
+        material: COAL
+        amount: 1
+        display-name: '&fCoal'
+        buy-price: '12'
+        sell-price: '3'
+      copper_ingot:
+        type: item
+        material: COPPER_INGOT
+        amount: 1
+        display-name: '&fCopper Ingot'
+        buy-price: '16'
+        sell-price: '4'
+      iron_ingot:
+        type: item
+        material: IRON_INGOT
+        amount: 1
+        display-name: '&fIron Ingot'
+        buy-price: '40'
+        sell-price: '10'
+      gold_ingot:
+        type: item
+        material: GOLD_INGOT
+        amount: 1
+        display-name: '&fGold Ingot'
+        buy-price: '80'
+        sell-price: '20'
+      redstone:
+        type: item
+        material: REDSTONE
+        amount: 1
+        display-name: '&fRedstone'
+        buy-price: '12'
+        sell-price: '3'
+      lapis_lazuli:
+        type: item
+        material: LAPIS_LAZULI
+        amount: 1
+        display-name: '&fLapis Lazuli'
+        buy-price: '20'
+        sell-price: '5'
+      quartz:
+        type: item
+        material: QUARTZ
+        amount: 1
+        display-name: '&fQuartz'
+        buy-price: '24'
+        sell-price: '6'
+      diamond:
+        type: item
+        material: DIAMOND
+        amount: 1
+        display-name: '&fDiamond'
+        buy-price: '400'
+        sell-price: '100'
+      emerald:
+        type: item
+        material: EMERALD
+        amount: 1
+        display-name: '&fEmerald'
+        buy-price: '300'
+        sell-price: '75'
+      netherite_scrap:
+        type: item
+        material: NETHERITE_SCRAP
+        amount: 1
+        display-name: '&fNetherite Scrap'
+        buy-price: '1200'
+        sell-price: '240'
+      ancient_debris:
+        type: item
+        material: ANCIENT_DEBRIS
+        amount: 1
+        display-name: '&fAncient Debris'
+        buy-price: '2000'
+        sell-price: '400'
+      amethyst_shard:
+        type: item
+        material: AMETHYST_SHARD
+        amount: 1
+        display-name: '&fAmethyst Shard'
+        buy-price: '32'
+        sell-price: '8'
+  farming:
+    display-name: '&aFarming & Food'
+    permission: ''
+    icon: WHEAT
+    items:
+      wheat_seeds:
+        type: item
+        material: WHEAT_SEEDS
+        amount: 1
+        display-name: '&fWheat Seeds'
+        buy-price: '8'
+        sell-price: '1'
+      carrot:
+        type: item
+        material: CARROT
+        amount: 1
+        display-name: '&fCarrot'
+        buy-price: '12'
+        sell-price: '2'
+      potato:
+        type: item
+        material: POTATO
+        amount: 1
+        display-name: '&fPotato'
+        buy-price: '12'
+        sell-price: '2'
+      wheat:
+        type: item
+        material: WHEAT
+        amount: 1
+        display-name: '&fWheat'
+        buy-price: '12'
+        sell-price: '3'
+      sugar_cane:
+        type: item
+        material: SUGAR_CANE
+        amount: 1
+        display-name: '&fSugar Cane'
+        buy-price: '12'
+        sell-price: '2'
+      bamboo:
+        type: item
+        material: BAMBOO
+        amount: 1
+        display-name: '&fBamboo'
+        buy-price: '8'
+        sell-price: '1'
+      cactus:
+        type: item
+        material: CACTUS
+        amount: 1
+        display-name: '&fCactus'
+        buy-price: '12'
+        sell-price: '2'
+      pumpkin:
+        type: item
+        material: PUMPKIN
+        amount: 1
+        display-name: '&fPumpkin'
+        buy-price: '24'
+        sell-price: '4'
+      melon_slice:
+        type: item
+        material: MELON_SLICE
+        amount: 1
+        display-name: '&fMelon Slice'
+        buy-price: '8'
+        sell-price: '1'
+      cooked_beef:
+        type: item
+        material: COOKED_BEEF
+        amount: 1
+        display-name: '&fCooked Beef'
+        buy-price: '20'
+        sell-price: '4'
+      bread:
+        type: item
+        material: BREAD
+        amount: 1
+        display-name: '&fBread'
+        buy-price: '16'
+        sell-price: '3'
+      golden_carrot:
+        type: item
+        material: GOLDEN_CARROT
+        amount: 1
+        display-name: '&fGolden Carrot'
+        buy-price: '80'
+        sell-price: '12'
+  tools:
+    display-name: '&bTools & Gear'
+    permission: ''
+    icon: DIAMOND_PICKAXE
+    items:
+      iron_pickaxe:
+        type: item
+        material: IRON_PICKAXE
+        amount: 1
+        display-name: '&fIron Pickaxe'
+        buy-price: '160'
+        sell-price: '30'
+      diamond_pickaxe:
+        type: item
+        material: DIAMOND_PICKAXE
+        amount: 1
+        display-name: '&fDiamond Pickaxe'
+        buy-price: '1400'
+        sell-price: '240'
+      diamond_sword:
+        type: item
+        material: DIAMOND_SWORD
+        amount: 1
+        display-name: '&fDiamond Sword'
+        buy-price: '1000'
+        sell-price: '180'
+      diamond_axe:
+        type: item
+        material: DIAMOND_AXE
+        amount: 1
+        display-name: '&fDiamond Axe'
+        buy-price: '1400'
+        sell-price: '240'
+      diamond_shovel:
+        type: item
+        material: DIAMOND_SHOVEL
+        amount: 1
+        display-name: '&fDiamond Shovel'
+        buy-price: '500'
+        sell-price: '80'
+      bow:
+        type: item
+        material: BOW
+        amount: 1
+        display-name: '&fBow'
+        buy-price: '160'
+        sell-price: '20'
+      shield:
+        type: item
+        material: SHIELD
+        amount: 1
+        display-name: '&fShield'
+        buy-price: '180'
+        sell-price: '20'
+      diamond_helmet:
+        type: item
+        material: DIAMOND_HELMET
+        amount: 1
+        display-name: '&fDiamond Helmet'
+        buy-price: '2200'
+        sell-price: '400'
+      diamond_chestplate:
+        type: item
+        material: DIAMOND_CHESTPLATE
+        amount: 1
+        display-name: '&fDiamond Chestplate'
+        buy-price: '3500'
+        sell-price: '650'
+      diamond_leggings:
+        type: item
+        material: DIAMOND_LEGGINGS
+        amount: 1
+        display-name: '&fDiamond Leggings'
+        buy-price: '3100'
+        sell-price: '550'
+      diamond_boots:
+        type: item
+        material: DIAMOND_BOOTS
+        amount: 1
+        display-name: '&fDiamond Boots'
+        buy-price: '1800'
+        sell-price: '300'
+      arrow:
+        type: item
+        material: ARROW
+        amount: 1
+        display-name: '&fArrow'
+        buy-price: '8'
+        sell-price: '1'
+  redstone:
+    display-name: '&cRedstone'
+    permission: ''
+    icon: REDSTONE
+    items:
+      repeater:
+        type: item
+        material: REPEATER
+        amount: 1
+        display-name: '&fRepeater'
+        buy-price: '80'
+        sell-price: '12'
+      comparator:
+        type: item
+        material: COMPARATOR
+        amount: 1
+        display-name: '&fComparator'
+        buy-price: '120'
+        sell-price: '20'
+      piston:
+        type: item
+        material: PISTON
+        amount: 1
+        display-name: '&fPiston'
+        buy-price: '100'
+        sell-price: '15'
+      sticky_piston:
+        type: item
+        material: STICKY_PISTON
+        amount: 1
+        display-name: '&fSticky Piston'
+        buy-price: '160'
+        sell-price: '20'
+      observer:
+        type: item
+        material: OBSERVER
+        amount: 1
+        display-name: '&fObserver'
+        buy-price: '120'
+        sell-price: '20'
+      hopper:
+        type: item
+        material: HOPPER
+        amount: 1
+        display-name: '&fHopper'
+        buy-price: '240'
+        sell-price: '40'
+      dispenser:
+        type: item
+        material: DISPENSER
+        amount: 1
+        display-name: '&fDispenser'
+        buy-price: '80'
+        sell-price: '12'
+      dropper:
+        type: item
+        material: DROPPER
+        amount: 1
+        display-name: '&fDropper'
+        buy-price: '60'
+        sell-price: '8'
+      redstone_torch:
+        type: item
+        material: REDSTONE_TORCH
+        amount: 1
+        display-name: '&fRedstone Torch'
+        buy-price: '20'
+        sell-price: '3'
+      rail:
+        type: item
+        material: RAIL
+        amount: 1
+        display-name: '&fRail'
+        buy-price: '20'
+        sell-price: '3'
+      powered_rail:
+        type: item
+        material: POWERED_RAIL
+        amount: 1
+        display-name: '&fPowered Rail'
+        buy-price: '100'
+        sell-price: '15'
+  enchantment:
+    display-name: '&dEnchantment'
+    permission: ''
+    icon: ENCHANTED_BOOK
+    items:
+      mending:
+        type: enchantment
+        enchantment: minecraft:mending
+        level: 1
+        display-name: '&dMending'
+        buy-price: '8000'
+        sell-price: '-1'
+      unbreaking_iii:
+        type: enchantment
+        enchantment: minecraft:unbreaking
+        level: 3
+        display-name: '&dUnbreaking Iii'
+        buy-price: '4000'
+        sell-price: '-1'
+      efficiency_v:
+        type: enchantment
+        enchantment: minecraft:efficiency
+        level: 5
+        display-name: '&dEfficiency V'
+        buy-price: '6000'
+        sell-price: '-1'
+      fortune_iii:
+        type: enchantment
+        enchantment: minecraft:fortune
+        level: 3
+        display-name: '&dFortune Iii'
+        buy-price: '7000'
+        sell-price: '-1'
+      silk_touch:
+        type: enchantment
+        enchantment: minecraft:silk_touch
+        level: 1
+        display-name: '&dSilk Touch'
+        buy-price: '6500'
+        sell-price: '-1'
+      sharpness_v:
+        type: enchantment
+        enchantment: minecraft:sharpness
+        level: 5
+        display-name: '&dSharpness V'
+        buy-price: '6000'
+        sell-price: '-1'
+      protection_iv:
+        type: enchantment
+        enchantment: minecraft:protection
+        level: 4
+        display-name: '&dProtection Iv'
+        buy-price: '5000'
+        sell-price: '-1'
+      feather_falling_iv:
+        type: enchantment
+        enchantment: minecraft:feather_falling
+        level: 4
+        display-name: '&dFeather Falling Iv'
+        buy-price: '4500'
+        sell-price: '-1'
+      looting_iii:
+        type: enchantment
+        enchantment: minecraft:looting
+        level: 3
+        display-name: '&dLooting Iii'
+        buy-price: '7000'
+        sell-price: '-1'
+      power_v:
+        type: enchantment
+        enchantment: minecraft:power
+        level: 5
+        display-name: '&dPower V'
+        buy-price: '5000'
+        sell-price: '-1'
+      infinity:
+        type: enchantment
+        enchantment: minecraft:infinity
+        level: 1
+        display-name: '&dInfinity'
+        buy-price: '6000'
+        sell-price: '-1'
+      aqua_affinity:
+        type: enchantment
+        enchantment: minecraft:aqua_affinity
+        level: 1
+        display-name: '&dAqua Affinity'
+        buy-price: '2500'
+        sell-price: '-1'
+      respiration_iii:
+        type: enchantment
+        enchantment: minecraft:respiration
+        level: 3
+        display-name: '&dRespiration Iii'
+        buy-price: '4000'
+        sell-price: '-1'
+      depth_strider_iii:
+        type: enchantment
+        enchantment: minecraft:depth_strider
+        level: 3
+        display-name: '&dDepth Strider Iii'
+        buy-price: '4500'
+        sell-price: '-1'
+  kits:
+    display-name: '&6Kits'
+    permission: ''
+    icon: CHEST
+    items:
+      starter:
+        type: kit
+        icon: CHEST
+        display-name: '&6Starter Kit'
+        buy-price: '500'
+        sell-price: '-1'
+        contents:
+          - 'IRON_PICKAXE 1'
+          - 'IRON_SWORD 1'
+          - 'BREAD 16'
+          - 'TORCH 32'
+      farmer:
+        type: kit
+        icon: CHEST
+        display-name: '&6Farmer Kit'
+        buy-price: '900'
+        sell-price: '-1'
+        contents:
+          - 'IRON_HOE 1'
+          - 'WHEAT_SEEDS 32'
+          - 'CARROT 16'
+          - 'POTATO 16'
+          - 'BONE_MEAL 32'
+      builder:
+        type: kit
+        icon: CHEST
+        display-name: '&6Builder Kit'
+        buy-price: '1800'
+        sell-price: '-1'
+        contents:
+          - 'STONE_BRICKS 64'
+          - 'OAK_PLANKS 64'
+          - 'GLASS 32'
+          - 'SCAFFOLDING 32'
+      pvp:
+        type: kit
+        icon: CHEST
+        display-name: '&6PvP Kit'
+        buy-price: '12000'
+        sell-price: '-1'
+        contents:
+          - 'DIAMOND_SWORD 1'
+          - 'DIAMOND_HELMET 1'
+          - 'DIAMOND_CHESTPLATE 1'
+          - 'DIAMOND_LEGGINGS 1'
+          - 'DIAMOND_BOOTS 1'
+          - 'GOLDEN_APPLE 8'
+          - 'BOW 1'
+          - 'ARROW 64'
+
+# Explicit per-item overrides for /sell, /sellgui and /worth.
+# Plain shop products with sell-price also supply a unit price. Set 0 here to disable a material.
+sell-prices:
+  COBBLESTONE: '1'
+  STONE: '2'
+  DIRT: '1'
+  SAND: '2'
+  GLASS: '3'
+  OAK_PLANKS: '2'
+  STONE_BRICKS: '3'
+  BRICKS: '8'
+  QUARTZ_BLOCK: '12'
+  OBSIDIAN: '30'
+  GLOWSTONE: '15'
+  WHITE_CONCRETE: '4'
+  COAL: '3'
+  COPPER_INGOT: '4'
+  IRON_INGOT: '10'
+  GOLD_INGOT: '20'
+  REDSTONE: '3'
+  LAPIS_LAZULI: '5'
+  QUARTZ: '6'
+  DIAMOND: '100'
+  EMERALD: '75'
+  NETHERITE_SCRAP: '240'
+  ANCIENT_DEBRIS: '400'
+  AMETHYST_SHARD: '8'
+  WHEAT_SEEDS: '1'
+  CARROT: '2'
+  POTATO: '2'
+  WHEAT: '3'
+  SUGAR_CANE: '2'
+  BAMBOO: '1'
+  CACTUS: '2'
+  PUMPKIN: '4'
+  MELON_SLICE: '1'
+  COOKED_BEEF: '4'
+  BREAD: '3'
+  GOLDEN_CARROT: '12'

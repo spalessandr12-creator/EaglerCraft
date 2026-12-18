@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "9c718f56-c441-4bfc-9fb4-affd54a199a8",
+  "owner": "5554f6e8-81d8-3a84-b704-782ff1460162",
+  "ownerName": "Omega_Glich",
+  "location": {
+    "world": "minecraft:overworld",
+    "x": 106,
+    "y": 71,
+    "z": 36
+  },
+  "container": "minecraft:barrel",
+  "tokenConsumed": false,
+  "created": "2026-12-15T18:13:09.531638823Z",
+  "offers": [
+    {
+      "id": "a650fa41-7141-437d-ab9e-efc13496c270",
+      "cost": [
+        {
+          "amount": 2,
+          "item": {
+            "id": "minecraft:paper",
+            "nbt": "H4sIAAAAAAAA/0XKMQqAMAwF0K8iSB0cxMs4ewPBVUIboWCT0sbzeFVH3/wc0GHcyOjgUqMKML8D2hgwpSjsC122ZspcOvReHzEAjYPzmrIKi9UBy1/9U03TKZQY/a53iMAHHV5932UAAAA="
+          }
+        },
+        null
+      ],
+      "reward": [
+        null,
+        {
+          "amount": 4,
+          "item": {
+            "id": "minecraft:potato",
+            "nbt": "H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCQm5mXmlyUmFZiVZBfkliSz8zAmpxfmlfCwMDAyAAAmjV4uTkAAAA="
+          }
+        }
+      ]
+    }
+  ],
+  "preservedOffers": []
+}

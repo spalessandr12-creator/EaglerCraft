@@ -1,0 +1,42 @@
+{
+  "stats": {
+    "minecraft:mined": {
+      "minecraft:short_grass": 52,
+      "minecraft:dirt": 3,
+      "minecraft:grass_block": 5
+    },
+    "minecraft:picked_up": {
+      "minecraft:dirt": 7,
+      "minecraft:wheat_seeds": 7,
+      "minecraft:chest": 1,
+      "minecraft:paper": 1,
+      "minecraft:gold_nugget": 1
+    },
+    "minecraft:dropped": {
+      "minecraft:paper": 1
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 1,
+      "minecraft:time_since_rest": 7177,
+      "minecraft:walk_one_cm": 21501,
+      "minecraft:leave_game": 2,
+      "minecraft:damage_taken": 10,
+      "minecraft:damage_dealt": 15,
+      "minecraft:play_time": 7177,
+      "minecraft:jump": 58,
+      "minecraft:time_since_death": 7177,
+      "minecraft:drop": 1,
+      "minecraft:open_chest": 2,
+      "minecraft:fall_one_cm": 946,
+      "minecraft:total_world_time": 7177,
+      "minecraft:fly_one_cm": 269,
+      "minecraft:crouch_one_cm": 166,
+      "minecraft:sneak_time": 44
+    },
+    "minecraft:used": {
+      "minecraft:chest": 1,
+      "minecraft:dirt": 2
+    }
+  },
+  "DataVersion": 5023
+}

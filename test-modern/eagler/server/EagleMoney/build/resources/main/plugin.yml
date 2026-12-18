@@ -1,0 +1,14 @@
+name: EagleMoney
+version: 1.0
+main: it.eaglemoney.EagleMoney
+api-version: '1.21'
+
+commands:
+  soldi:
+    description: Gestione del denaro EagleMoney
+    usage: /soldi
+
+permissions:
+  eaglemoney.admin:
+    description: Permette di creare denaro
+    default: op

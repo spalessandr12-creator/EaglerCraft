@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "8562f087-e222-4258-9444-a68e2d317429",
+  "owner": "5554f6e8-81d8-3a84-b704-782ff1460162",
+  "ownerName": "Omega_Glich",
+  "location": {
+    "world": "minecraft:overworld",
+    "x": 106,
+    "y": 71,
+    "z": 34
+  },
+  "container": "minecraft:barrel",
+  "tokenConsumed": false,
+  "created": "2026-12-15T18:29:37.336673037Z",
+  "offers": [
+    {
+      "id": "7ced244f-f6bf-4706-98dd-24183a09cfb2",
+      "cost": [
+        {
+          "amount": 2,
+          "item": {
+            "id": "minecraft:gold_nugget",
+            "nbt": "H4sIAAAAAAAA/21QvU4DMQz2cdeqBHXh7wl4io6IFYmp68mXuLnoLg5KHMTb8Ko4HShDl0SWv18bgB7u3lDwSLmExAAPPzu4CQ6eYmCyGU9y8Gl1I1fvSXrY2FRZAKAzYGyKn4mJpXTwciEQ2xlZoi5GvwZ90xflHBwp6fkqrvTweFlUnjLhEtg3IzD/09haJMWRMdItbOhbMpqG6mAbBNdgG6Gyo6zO5HQaJi0AuxZ9TRmG1kcxaTrVYlHOmH2RHBaSOafqZwUPotKwfdd6gn8zXM3i9IAG7j/qpPavdVmCHHGtpFfZxyZAh/OHnQrALzkfoT11AQAA"
+          }
+        },
+        null
+      ],
+      "reward": [
+        null,
+        {
+          "amount": 1,
+          "item": {
+            "id": "minecraft:bread",
+            "nbt": "H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwsCfm5mXmlyUmFZilVSUmpjCzMCanF+aV8LAwMDIAAAbJXArOAAAAA=="
+          }
+        }
+      ]
+    }
+  ],
+  "preservedOffers": []
+}

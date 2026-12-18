@@ -1,0 +1,96 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:pumpkin": 1,
+      "minecraft:grass_block": 167,
+      "minecraft:wooden_axe": 31,
+      "minecraft:crafting_table": 2,
+      "minecraft:chest": 1,
+      "minecraft:wooden_pickaxe": 17,
+      "minecraft:map": 1,
+      "minecraft:dirt": 3
+    },
+    "minecraft:crafted": {
+      "minecraft:stick": 4,
+      "minecraft:wooden_axe": 1,
+      "minecraft:wooden_pickaxe": 1,
+      "minecraft:oak_planks": 20,
+      "minecraft:chest": 1,
+      "minecraft:crafting_table": 1
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 2,
+      "minecraft:time_since_rest": 24532,
+      "minecraft:walk_one_cm": 63905,
+      "minecraft:leave_game": 1,
+      "minecraft:mob_kills": 14,
+      "minecraft:damage_taken": 45,
+      "minecraft:play_time": 24532,
+      "minecraft:damage_dealt": 1330,
+      "minecraft:jump": 311,
+      "minecraft:time_since_death": 24532,
+      "minecraft:drop": 7,
+      "minecraft:sprint_one_cm": 19295,
+      "minecraft:open_chest": 7,
+      "minecraft:fall_one_cm": 8400,
+      "minecraft:total_world_time": 24532,
+      "minecraft:fly_one_cm": 121307,
+      "minecraft:crouch_one_cm": 1684,
+      "minecraft:sneak_time": 777
+    },
+    "minecraft:killed": {
+      "minecraft:pig": 4,
+      "minecraft:sheep": 4,
+      "minecraft:cow": 6
+    },
+    "minecraft:dropped": {
+      "minecraft:rotten_flesh": 4,
+      "minecraft:gold_nugget": 1,
+      "minecraft:wheat_seeds": 1,
+      "minecraft:paper": 1
+    },
+    "minecraft:mined": {
+      "minecraft:tall_grass": 1,
+      "minecraft:dirt": 2,
+      "minecraft:chest": 2,
+      "minecraft:pumpkin": 1,
+      "minecraft:dandelion": 11,
+      "minecraft:coal_ore": 7,
+      "minecraft:grass_block": 1,
+      "minecraft:short_grass": 4,
+      "minecraft:oak_leaves": 3,
+      "minecraft:poppy": 2,
+      "minecraft:crafting_table": 2,
+      "minecraft:cornflower": 1,
+      "minecraft:oxeye_daisy": 1,
+      "minecraft:oak_log": 6,
+      "minecraft:azure_bluet": 3,
+      "minecraft:stone": 7
+    },
+    "minecraft:picked_up": {
+      "minecraft:porkchop": 8,
+      "minecraft:dirt": 3,
+      "minecraft:cobblestone": 7,
+      "minecraft:poppy": 2,
+      "minecraft:white_wool": 2,
+      "minecraft:black_wool": 1,
+      "minecraft:light_gray_wool": 1,
+      "minecraft:leather": 3,
+      "minecraft:crafting_table": 2,
+      "minecraft:azure_bluet": 3,
+      "minecraft:beef": 14,
+      "minecraft:rotten_flesh": 4,
+      "minecraft:oxeye_daisy": 1,
+      "minecraft:coal": 7,
+      "minecraft:oak_log": 6,
+      "minecraft:dandelion": 10,
+      "minecraft:wheat_seeds": 2,
+      "minecraft:mutton": 8,
+      "minecraft:chest": 1,
+      "minecraft:cornflower": 1,
+      "minecraft:pumpkin": 1,
+      "minecraft:paper": 2
+    }
+  },
+  "DataVersion": 5023
+}

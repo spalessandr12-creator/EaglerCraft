@@ -1,0 +1,70 @@
+1797333874612:stop
+1797335239278:whitelist add Omega_Glich
+1797335614388:op Omega_Glich
+1797339882473:stop
+1797343181346:op Sori
+1797343262555:whitelist
+1797343781011:stop
+1797355115594:plugins
+1797355132641:stop
+1797357834377:time set day
+1797358794873:stop
+1797434696092:plugins
+1797436269811:stop
+1797438380467:op Sori
+1797439890501:stop
+1797440749446:plugin
+1797443375666:stop
+1797444368748:insegna rimuovi-tutte
+1797444408642:plugins
+1797444422848:insegna rimuovi-tutte
+1797444456221:stop
+1797444593374:insegna rimuovi-tutte
+1797444638317:stop
+1797518524818:ok
+1797524059629:[?0u[?2026;2$y[?2027;0$y[?2048;0$y[?1;2c
+1797524091678:stop
+1797526120892:whitelist add N_iga
+1797527057913:stop
+1797528997372:ok
+1797529755393:pop
+1797536924093:whitelist list
+1797536965237:whitelist N_iger
+1797536979792:whitelist add N_iger
+1797537351685:say che fai di bello?
+1797537393532:say perchè sei molto bello
+1797537736908:tellraw @a {"text":"Sori joined the game","color":"yellow","italic":false}
+1797537773009:/tellraw @a {"text":"Sori joined the game","color":"yellow","italic":false}
+1797538208020:say che schiappa sei già morto?
+1797538276815:give N_iga bread 5
+1797538301092:minecraft:give N_iga bread 5
+1797538310021:say non dirlo a nessuno
+1797538348922:say guarda che è illegale
+1797538388927:say stai zitto o ti metto in adventure
+1797538423768:say ne sei sicuro?
+1797538433753:say cosa dovrei perdere?
+1797538506544:say la chat
+1797538540693:say e tutti i processi in esecuzione nel server
+1797538558875:say tipo errori tentativi di accesso e altre cose
+1797538610661:say bastardo mi hai fatto uscire mille scritte di errore
+1797538656546:give N_iga torch 64
+1797538695673:minecraft:give N_iga torch 64
+1797538723129:op list
+1797538736305:ban list
+1797538763997:soldi admin give N_iga 1
+1797538855807:say per sapere te fino a che ora pensi di giocare che io devo tenere il computer acceso?
+1797538931337:say ok programmo lo spegnimento del server verso le 9:40
+1797538946636:say mi consuma batteria
+1797538969896:say poi deve averne per tenere acceso le prime due ore domani
+1797539000739:say di informatica
+1797539008482:say in teoria si
+1797600830744:authme changepassword ROCKKK Finocchio
+1797603059965:whitelist add AlfredoVauthier
+1797603226133:whitelist alfreddo
+1797603250586:whitelist add alfreddo
+1797607329326:lol
+1797608660594:opo
+1797610974212:plugins
+1797611004403:grep -i -A 15 -B 5 "MTVehicles" logs/latest.log
+1797613377063:opo
+1797616216207:èpè

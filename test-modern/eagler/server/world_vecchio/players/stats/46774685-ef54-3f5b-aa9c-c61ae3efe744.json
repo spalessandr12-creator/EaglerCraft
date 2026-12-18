@@ -1,0 +1,29 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:paper": 1
+    },
+    "minecraft:custom": {
+      "minecraft:talked_to_villager": 4,
+      "minecraft:time_since_rest": 48525,
+      "minecraft:walk_one_cm": 58606,
+      "minecraft:leave_game": 5,
+      "minecraft:play_time": 48525,
+      "minecraft:jump": 192,
+      "minecraft:time_since_death": 48525,
+      "minecraft:open_barrel": 12,
+      "minecraft:sprint_one_cm": 2411,
+      "minecraft:open_chest": 1,
+      "minecraft:fall_one_cm": 450,
+      "minecraft:total_world_time": 48525,
+      "minecraft:fly_one_cm": 29423,
+      "minecraft:interact_with_anvil": 1,
+      "minecraft:crouch_one_cm": 250,
+      "minecraft:sneak_time": 185
+    },
+    "minecraft:used": {
+      "minecraft:barrel": 4
+    }
+  },
+  "DataVersion": 5023
+}
